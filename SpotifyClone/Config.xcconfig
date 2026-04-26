@@ -1,0 +1,11 @@
+//
+//  Config.xcconfig
+//  SampleApp
+//
+//  Created by Hemanth M B on 19/04/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+SPOTIFY_CLIENT_ID = e6b2a317fe2446e3b2057fe5d2954947
+SPOTIFY_CLIENT_SECRET = 085cca283bee411d8c312836e337e18c

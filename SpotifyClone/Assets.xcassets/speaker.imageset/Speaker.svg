@@ -1,0 +1,20 @@
+<svg width="66" height="60" viewBox="0 0 66 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_117_13)">
+<mask id="path-1-inside-1_117_13" fill="white">
+<path d="M0 19C0 16.7909 1.79086 15 4 15H34V42H4C1.79086 42 0 40.2091 0 38V19Z"/>
+</mask>
+<path d="M-6 19C-6 13.4772 -1.52285 9 4 9H34V21H6L-6 19ZM34 48H4C-1.52285 48 -6 43.5228 -6 38L6 36H34V48ZM4 48C-1.52285 48 -6 43.5228 -6 38V19C-6 13.4772 -1.52285 9 4 9L6 21V36L4 48ZM6 36M34 15V42V15" fill="black" mask="url(#path-1-inside-1_117_13)"/>
+<path d="M60 15H61C63.7614 15 66 17.2386 66 20V37C66 39.7614 63.7614 42 61 42H60V15Z" fill="black"/>
+<rect x="48" width="6" height="57" rx="3" fill="black"/>
+<rect x="29.6906" y="17.73" width="28.7496" height="6" rx="3" transform="rotate(-41.3336 29.6906 17.73)" fill="black"/>
+<rect width="28.7496" height="6" rx="3" transform="matrix(0.750876 0.660443 0.660443 -0.750876 29.7 39.2653)" fill="black"/>
+<path d="M11 54H30V54C30 57.3137 27.3137 60 24 60H17C13.6863 60 11 57.3137 11 54V54Z" fill="black"/>
+<rect x="13.45" y="38.1588" width="6" height="24.0304" rx="3" transform="rotate(-31.7677 13.45 38.1588)" fill="black"/>
+<rect x="-0.5" y="38.3001" width="6" height="24.8216" rx="2" transform="rotate(-33.3684 -0.5 38.3001)" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_117_13">
+<rect width="66" height="60" fill="white"/>
+</clipPath>
+</defs>
+</svg>
