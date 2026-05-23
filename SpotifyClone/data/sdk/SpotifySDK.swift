@@ -165,13 +165,13 @@ final class SpotifySDK {
         return result
     }
 
-    func getCurrentlyPlayingTrack() async throws -> CurrentlyPlayingTrackResponse? {
-        if let cached: CurrentlyPlayingTrackResponse = try apiCache.get(forKey: CacheKeys.currentlyPlaying) {
+    func getCurrentlyPlayingTrack(ignoreCache: Bool = false) async throws -> CurrentlyPlayingTrackResponse? {
+        if !ignoreCache, let cached: CurrentlyPlayingTrackResponse = try apiCache.get(forKey: CacheKeys.currentlyPlaying) {
             return cached
         }
         let token = try await refreshAndGetToken()
         let result: CurrentlyPlayingTrackResponse = try await get("\(spotifyAPIBase)/me/player/currently-playing", token: token)
-        try apiCache.set(result, forKey: CacheKeys.currentlyPlaying)
+        try apiCache.set(result, forKey: CacheKeys.currentlyPlaying, ttl: TimeInterval(13))
         return result
     }
 
@@ -291,7 +291,13 @@ final class SpotifySDK {
             throw SDKError.httpError(statusCode: http.statusCode)
         }
         
+        if http.statusCode == 204 {
+            throw SDKError.httpError(statusCode: http.statusCode)
+        }
+        
+        
         do {
+//            print("Data : ", String(data: data, encoding: .utf8) ?? "Unable to decode data")
             return try JSONDecoder().decode(T.self, from: data)
         } catch let error as DecodingError {
             switch error {

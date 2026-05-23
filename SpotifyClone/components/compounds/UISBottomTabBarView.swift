@@ -15,6 +15,17 @@ class UISBottomTabBarView: UIView {
     override init(frame: CGRect) {
         super.init(frame: frame)
         
+        let spacer = UIView()
+        spacer.translatesAutoresizingMaskIntoConstraints = false
+        self.addSubview(spacer)
+        
+        NSLayoutConstraint.activate([
+            spacer.topAnchor.constraint(equalTo: self.safeAreaLayoutGuide.bottomAnchor),
+            spacer.leadingAnchor.constraint(equalTo: self.leadingAnchor),
+            spacer.trailingAnchor.constraint(equalTo: self.trailingAnchor),
+            spacer.bottomAnchor.constraint(equalTo: self.bottomAnchor),
+        ])
+        
         self.stackView = UIStackView()
         self.stackView.translatesAutoresizingMaskIntoConstraints = false
         self.addSubview(self.stackView)
@@ -29,15 +40,15 @@ class UISBottomTabBarView: UIView {
             self.stackView.topAnchor.constraint(equalTo: self.topAnchor),
             self.stackView.leadingAnchor.constraint(equalTo: self.leadingAnchor),
             self.stackView.trailingAnchor.constraint(equalTo: self.trailingAnchor),
-            self.stackView.bottomAnchor.constraint(equalTo: self.bottomAnchor),
+            self.stackView.bottomAnchor.constraint(equalTo: spacer.topAnchor),
         ])
         
         self.backgroundColor = .clear
         
         self.gradientLayer = CAGradientLayer()
-        gradientLayer.colors = [UIColor(hex: "#121212", alpha: 0.19).cgColor,
-                                UIColor(hex: "#121212", alpha: 0.6).cgColor,
-                                UIColor(hex: "#121212", alpha: 0.82).cgColor,
+        gradientLayer.colors = [UIColor(hex: "#121212", alpha: 0.85).cgColor,
+                                UIColor(hex: "#121212", alpha: 0.87).cgColor,
+                                UIColor(hex: "#121212", alpha: 0.93).cgColor,
                                 UIColor(hex: "#121212", alpha: 1).cgColor ]
         gradientLayer.locations = [0, 0.27, 0.57, 1]
         gradientLayer.startPoint = CGPoint(x: 0.5, y: 0)
@@ -67,9 +78,4 @@ class UISBottomTabBarView: UIView {
     func addArrangedTabItem(_ view: UIView) {
         self.stackView.addArrangedSubview(view)
     }
-    
-    
-    
-    
-    
 }

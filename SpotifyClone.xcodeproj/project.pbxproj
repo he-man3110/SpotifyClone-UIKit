@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		67BC09382FC19156007D315A /* UIView-Shimmer in Frameworks */ = {isa = PBXBuildFile; productRef = 67BC09372FC19156007D315A /* UIView-Shimmer */; };
+		67BC093B2FC1AF9F007D315A /* ColorKit in Frameworks */ = {isa = PBXBuildFile; productRef = 67BC093A2FC1AF9F007D315A /* ColorKit */; };
 		67BCB8CC2F8BFE420088052E /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 67BCB8CB2F8BFE420088052E /* SDWebImage */; };
 		67F102572F81041300E40295 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 67F102562F81041300E40295 /* RealmSwift */; };
 /* End PBXBuildFile section */
@@ -42,7 +44,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				67BCB8CC2F8BFE420088052E /* SDWebImage in Frameworks */,
+				67BC09382FC19156007D315A /* UIView-Shimmer in Frameworks */,
 				67F102572F81041300E40295 /* RealmSwift in Frameworks */,
+				67BC093B2FC1AF9F007D315A /* ColorKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -87,6 +91,8 @@
 			packageProductDependencies = (
 				67F102562F81041300E40295 /* RealmSwift */,
 				67BCB8CB2F8BFE420088052E /* SDWebImage */,
+				67BC09372FC19156007D315A /* UIView-Shimmer */,
+				67BC093A2FC1AF9F007D315A /* ColorKit */,
 			);
 			productName = SampleApp;
 			productReference = 679D54662F5D591D004D6D39 /* SpotifyClone.app */;
@@ -119,6 +125,8 @@
 			packageReferences = (
 				67F102552F81041300E40295 /* XCRemoteSwiftPackageReference "realm-swift" */,
 				67BCB8CA2F8BFE420088052E /* XCRemoteSwiftPackageReference "sdwebimage" */,
+				67BC09362FC19156007D315A /* XCRemoteSwiftPackageReference "UIView-Shimmer" */,
+				67BC09392FC1AF9F007D315A /* XCRemoteSwiftPackageReference "ColorKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 679D54672F5D591D004D6D39 /* Products */;
@@ -374,6 +382,22 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		67BC09362FC19156007D315A /* XCRemoteSwiftPackageReference "UIView-Shimmer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/omerfarukozturk/UIView-Shimmer.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.4;
+			};
+		};
+		67BC09392FC1AF9F007D315A /* XCRemoteSwiftPackageReference "ColorKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Boris-Em/ColorKit.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
 		67BCB8CA2F8BFE420088052E /* XCRemoteSwiftPackageReference "sdwebimage" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/sdwebimage/sdwebimage?tab=readme-ov-file";
@@ -393,6 +417,16 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		67BC09372FC19156007D315A /* UIView-Shimmer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 67BC09362FC19156007D315A /* XCRemoteSwiftPackageReference "UIView-Shimmer" */;
+			productName = "UIView-Shimmer";
+		};
+		67BC093A2FC1AF9F007D315A /* ColorKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 67BC09392FC1AF9F007D315A /* XCRemoteSwiftPackageReference "ColorKit" */;
+			productName = ColorKit;
+		};
 		67BCB8CB2F8BFE420088052E /* SDWebImage */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 67BCB8CA2F8BFE420088052E /* XCRemoteSwiftPackageReference "sdwebimage" */;

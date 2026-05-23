@@ -95,8 +95,11 @@ class UIBottomTabBarItem: UIControl, BottomTabBarItem {
         
         NSLayoutConstraint.activate([
             // Stack fills the item view
+            self.stackView.topAnchor.constraint(equalTo: self.topAnchor, constant: 16),
+            self.stackView.bottomAnchor.constraint(equalTo: self.bottomAnchor),
+            
             self.stackView.centerXAnchor.constraint(equalTo: self.centerXAnchor),
-            self.stackView.centerYAnchor.constraint(equalTo: self.centerYAnchor),
+//            self.stackView.centerYAnchor.constraint(equalTo: self.centerYAnchor),
 
             // Fixed icon size
             self.icon.widthAnchor.constraint(equalToConstant: 28),

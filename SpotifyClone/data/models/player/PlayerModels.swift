@@ -66,16 +66,16 @@ enum CurrentlyPlayingType: String, Codable {
 }
 
 struct CurrentlyPlayingTrackResponse: Codable {
-    let device: Device
-    let repeatState: RepeatState
-    let shuffleState: Bool
+    let device: Device?
+    let repeatState: RepeatState?
+    let shuffleState: Bool?
     let context: SpotifyContext?
     let timestamp: Int
     let progressMs: Int?
     let isPlaying: Bool
     let item: Track?
-    let currentlyPlayingType: CurrentlyPlayingType
-    let actions: PlaybackActions
+    let currentlyPlayingType: CurrentlyPlayingType?
+    let actions: PlaybackActions?
 
     enum CodingKeys: String, CodingKey {
         case device, context, timestamp, actions
