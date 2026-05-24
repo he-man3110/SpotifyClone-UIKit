@@ -1,0 +1,21 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+*.xcuserdata/
+*.xcdebugger/
+# CocoaPods (Optional: remove if you want to commit your pods)
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.build/
+
+# macOS system files
+.DS_Store
